@@ -41,7 +41,7 @@ export function DrGradeScale({ activeIndex }: DrGradeScaleProps) {
                     ? // The predicted step is the only crimson thing in the row;
                       // everything else stays neutral.
                       'bg-brand-500/12 text-ink-900 ring-1 ring-brand-500/40'
-                    : 'bg-white/[0.03] text-ink-400 ring-1 ring-white/8',
+                    : 'bg-ink-50 text-ink-500 ring-1 ring-line',
                 ].join(' ')}
               >
                 <span className={isActive ? 'text-brand-700' : 'text-ink-500'}>

@@ -14,11 +14,11 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 const VARIANTS: Record<ButtonVariant, string> = {
   primary:
-    'bg-brand-600 text-white shadow-sm shadow-brand-900/40 ring-1 ring-brand-500/30 hover:bg-brand-500 active:bg-brand-600 active:brightness-95 disabled:bg-ink-200 disabled:text-ink-500 disabled:shadow-none disabled:ring-0',
+    'bg-brand-600 text-white shadow-sm shadow-brand-900/15 ring-1 ring-brand-500/30 hover:bg-brand-500 active:bg-brand-600 active:brightness-95 disabled:bg-ink-200 disabled:text-ink-500 disabled:shadow-none disabled:ring-0',
   secondary:
-    'bg-white/[0.06] text-ink-800 ring-1 ring-white/12 backdrop-blur-sm hover:bg-white/[0.1] hover:text-ink-900 active:bg-white/[0.14] disabled:text-ink-400',
+    'bg-white text-ink-700 ring-1 ring-line hover:bg-ink-50 hover:text-ink-900 active:bg-ink-100 disabled:text-ink-400',
   ghost:
-    'bg-transparent text-ink-500 hover:bg-white/[0.06] hover:text-ink-900 active:bg-white/[0.1] disabled:text-ink-400',
+    'bg-transparent text-ink-500 hover:bg-ink-100 hover:text-ink-900 active:bg-ink-200 disabled:text-ink-400',
 }
 
 const SIZES: Record<ButtonSize, string> = {

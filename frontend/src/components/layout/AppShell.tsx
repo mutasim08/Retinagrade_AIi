@@ -98,7 +98,7 @@ export function AppShell({
   return (
     /* Transparent shell: the ambient background paints the page, so the cards
        float over it instead of sitting on an opaque fill. */
-    <div className="relative min-h-dvh">
+    <div className="relative isolate min-h-dvh">
       <AppBackground />
 
       <a
@@ -135,7 +135,7 @@ export function AppShell({
               type="button"
               onClick={() => setIsDrawerOpen(false)}
               aria-label="Close navigation menu"
-              className="absolute top-4 right-3 grid size-8 place-items-center rounded-lg text-ink-500 transition-colors hover:bg-white/[0.06] hover:text-ink-900"
+              className="absolute top-4 right-3 grid size-8 place-items-center rounded-lg text-ink-500 transition-colors hover:bg-ink-100 hover:text-ink-900"
             >
               <CloseIcon className="size-4.5" />
             </button>
@@ -152,7 +152,7 @@ export function AppShell({
 
       <div
         className={cx(
-          'transition-[padding] duration-200 ease-out',
+          'relative z-10 transition-[padding] duration-200 ease-out',
           isSidebarCollapsed ? CONTENT_INSET_RAIL : CONTENT_INSET,
         )}
       >

@@ -88,7 +88,15 @@ export function AnalyzePage({
       </header>
 
       <div className="mt-9">
-        <ModalitySelector value={modality} onChange={onModalityChange} />
+        <ModalitySelector
+          value={modality}
+          onChange={onModalityChange}
+          disabled={hasImage}
+        />
+        <p className="mt-2 text-[12px] leading-relaxed text-ink-500">
+          Choose the modality before uploading. To switch after an image is
+          selected, clear it with “Change modality”.
+        </p>
       </div>
 
       <div className="mt-9">

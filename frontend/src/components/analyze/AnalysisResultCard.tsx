@@ -43,7 +43,7 @@ export function AnalysisResultCard({
       />
 
       <CardBody className="space-y-7">
-        <div className="rounded-2xl border border-line bg-white/[0.03] px-5 py-8 text-center">
+        <div className="rounded-2xl border border-line bg-ink-50/70 px-5 py-8 text-center">
           <h3 className="text-[13px] font-medium tracking-[0.14em] text-ink-500 uppercase">
             Predicted grade
           </h3>

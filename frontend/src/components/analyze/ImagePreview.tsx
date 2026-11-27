@@ -5,6 +5,7 @@ export interface ImagePreviewProps {
   fileName: string
   modalityLabel: string
   onChangeImage: () => void
+  onChangeModality: () => void
   disabled?: boolean
 }
 
@@ -20,10 +21,11 @@ export function ImagePreview({
   fileName,
   modalityLabel,
   onChangeImage,
+  onChangeModality,
   disabled = false,
 }: ImagePreviewProps) {
   return (
-    <div className="rounded-2xl border border-line bg-white/[0.02] p-4 sm:p-5">
+    <div className="rounded-2xl border border-line bg-white p-4 sm:p-5">
       <div className="flex flex-col items-center gap-5 sm:flex-row sm:items-center">
         {/*
           The capture is shown on true black with no filter, tint or blend of any
@@ -49,15 +51,26 @@ export function ImagePreview({
             <span className="font-medium text-ink-800">{modalityLabel}</span>
           </p>
 
-          <button
-            type="button"
-            onClick={onChangeImage}
-            disabled={disabled}
-            className="mt-4 inline-flex items-center gap-1.5 rounded-lg border border-line px-3 py-1.5 text-[13px] font-medium text-ink-500 transition-colors duration-150 hover:border-white/[0.16] hover:bg-white/[0.05] hover:text-ink-900 disabled:cursor-not-allowed disabled:text-ink-400"
-          >
-            <UploadIcon className="size-3.5" />
-            Change image
-          </button>
+          <div className="mt-4 flex flex-wrap justify-center gap-2 sm:justify-start">
+            <button
+              type="button"
+              onClick={onChangeImage}
+              disabled={disabled}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-line px-3 py-1.5 text-[13px] font-medium text-ink-500 transition-colors duration-150 hover:border-line-strong hover:bg-ink-50 hover:text-ink-900 disabled:cursor-not-allowed disabled:text-ink-400"
+            >
+              <UploadIcon className="size-3.5" />
+              Change image
+            </button>
+            <button
+              type="button"
+              onClick={onChangeModality}
+              disabled={disabled}
+              aria-label="Change modality and clear selected image"
+              className="inline-flex items-center rounded-lg border border-line px-3 py-1.5 text-[13px] font-medium text-ink-500 transition-colors duration-150 hover:border-line-strong hover:bg-ink-50 hover:text-ink-900 disabled:cursor-not-allowed disabled:text-ink-400"
+            >
+              Change modality
+            </button>
+          </div>
         </div>
       </div>
     </div>

@@ -81,6 +81,7 @@ export function ImageDropzone({
           fileName={file.name}
           modalityLabel={modalityLabel}
           onChangeImage={openPicker}
+          onChangeModality={() => onSelect(null)}
           disabled={disabled}
         />
         {fileInput}
@@ -110,10 +111,10 @@ export function ImageDropzone({
           disabled ? 'cursor-not-allowed opacity-50' : 'cursor-pointer',
           isDragging
             ? 'border-brand-500/60 bg-brand-500/[0.08]'
-            : 'border-white/[0.12] bg-white/[0.02] hover:border-brand-500/40 hover:bg-brand-500/[0.03]',
+            : 'border-ink-300 bg-white/80 hover:border-brand-500/40 hover:bg-brand-500/[0.03]',
         ].join(' ')}
       >
-        <span className="grid size-14 place-items-center rounded-2xl bg-white/[0.05] text-ink-400 ring-1 ring-white/10">
+        <span className="grid size-14 place-items-center rounded-2xl bg-ink-100 text-ink-600 ring-1 ring-ink-200">
           <UploadIcon className="size-6" />
         </span>
 

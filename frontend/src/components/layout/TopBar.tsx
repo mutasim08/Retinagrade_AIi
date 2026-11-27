@@ -14,7 +14,7 @@ export interface TopBarProps {
 }
 
 const TOGGLE_CLASSES =
-  'grid size-9 shrink-0 place-items-center rounded-lg text-ink-400 transition-colors duration-150 hover:bg-white/[0.06] hover:text-ink-900'
+  'grid size-9 shrink-0 place-items-center rounded-lg text-ink-500 transition-colors duration-150 hover:bg-ink-100 hover:text-ink-900'
 
 /**
  * Slim sticky bar holding the navigation toggle at the very top-left.

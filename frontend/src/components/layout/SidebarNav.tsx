@@ -61,7 +61,7 @@ export function SidebarNav({
                 : 'flex w-full items-center gap-3 px-3 py-2.5 text-left',
               isActive
                 ? 'bg-brand-500/10 text-ink-900 ring-1 ring-brand-500/25'
-                : 'text-ink-400 hover:bg-white/[0.04] hover:text-ink-800',
+                : 'text-ink-500 hover:bg-ink-100 hover:text-ink-900',
             ].join(' ')}
           >
             <Icon

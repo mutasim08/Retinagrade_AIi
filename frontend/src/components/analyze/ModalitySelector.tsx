@@ -89,7 +89,7 @@ export function ModalitySelector({
                 disabled ? 'cursor-not-allowed opacity-50' : 'cursor-pointer',
                 isSelected
                   ? 'border-brand-500/60 bg-brand-500/[0.08]'
-                  : 'border-line bg-white/[0.02] hover:border-white/[0.16] hover:bg-white/[0.04]',
+                  : 'border-line bg-white hover:border-brand-500/40 hover:bg-ink-50',
               ].join(' ')}
             >
               <span
@@ -97,7 +97,7 @@ export function ModalitySelector({
                   'grid size-11 shrink-0 place-items-center rounded-xl transition-colors duration-150',
                   isSelected
                     ? 'bg-brand-600 text-white'
-                    : 'bg-white/[0.05] text-ink-400 ring-1 ring-white/10',
+                    : 'bg-ink-100 text-ink-600 ring-1 ring-ink-200',
                 ].join(' ')}
               >
                 <RetinaIcon className="size-5" />
@@ -123,7 +123,7 @@ export function ModalitySelector({
                   'grid size-5 shrink-0 place-items-center rounded-full border transition-colors duration-150',
                   isSelected
                     ? 'border-brand-600 bg-brand-600 text-white'
-                    : 'border-white/[0.16] text-transparent',
+                    : 'border-ink-300 text-transparent',
                 ].join(' ')}
               >
                 <CheckIcon className="size-3" />

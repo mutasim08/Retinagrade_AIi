@@ -162,8 +162,8 @@ function GradCamCard({
                   <div className="w-40">
                     <Skeleton className="h-32 w-full" />
                   </div>
-                  <p className="text-xs font-medium text-ink-400">Computing heatmap</p>
-                  <p className="text-[11px] leading-relaxed text-ink-500">
+                  <p className="text-xs font-medium text-slate-300">Computing heatmap</p>
+                  <p className="text-[11px] leading-relaxed text-slate-300/75">
                     The backend runs a forward and backward pass over the same
                     checkpoint used for the grade.
                   </p>
@@ -175,10 +175,10 @@ function GradCamCard({
                   <p className="text-xs font-medium text-amber-300">
                     The heatmap could not be produced
                   </p>
-                  <p className="text-[11px] leading-relaxed text-ink-500">
+                  <p className="text-[11px] leading-relaxed text-slate-300/75">
                     {error ?? 'The request to /gradcam failed.'}
                   </p>
-                  <p className="text-[11px] leading-relaxed text-ink-400">
+                  <p className="text-[11px] leading-relaxed text-slate-300/75">
                     The DR grade is unaffected.
                   </p>
                 </div>
@@ -186,11 +186,11 @@ function GradCamCard({
 
               {status === 'idle' ? (
                 <div className="flex w-full max-w-sm flex-col items-center gap-2 py-12 text-center">
-                  <span className="grid size-12 place-items-center rounded-2xl bg-white/5 text-ink-400 ring-1 ring-white/10">
+                  <span className="grid size-12 place-items-center rounded-2xl bg-white/5 text-slate-300 ring-1 ring-white/10">
                     <LayersIcon className="size-5.5" />
                   </span>
-                  <p className="text-sm font-medium text-ink-600">No heatmap yet</p>
-                  <p className="text-xs leading-relaxed text-ink-500">
+                  <p className="text-sm font-medium text-slate-100">No heatmap yet</p>
+                  <p className="text-xs leading-relaxed text-slate-300/75">
                     Run the analysis to request a Grad-CAM map for the same capture.
                   </p>
                   <Button
@@ -221,7 +221,7 @@ function GradCamCard({
             {metadata.map((entry) => (
               <div
                 key={entry.label}
-                className="rounded-lg bg-white/[0.03] px-2.5 py-2 ring-1 ring-line"
+                className="rounded-lg bg-ink-50 px-2.5 py-2 ring-1 ring-line"
               >
                 <dt className="truncate text-[11px] text-ink-500">{entry.label}</dt>
                 <dd className="mt-0.5 font-mono text-xs font-medium text-ink-700">
