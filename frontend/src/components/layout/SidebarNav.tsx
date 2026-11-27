@@ -1,11 +1,10 @@
 import { NAV_ITEMS } from '../../data/clinical'
 import type { NavItemId } from '../../types'
-import { CpuIcon, LayersIcon, UploadIcon } from '../icons'
+import { LayersIcon, UploadIcon } from '../icons'
 
 const NAV_ICONS = {
   analyze: UploadIcon,
   explainability: LayersIcon,
-  model: CpuIcon,
 } as const
 
 export interface SidebarNavProps {
@@ -17,7 +16,7 @@ export interface SidebarNavProps {
 }
 
 /**
- * The three destinations, in workflow order, and nothing else.
+ * The available destinations, in workflow order.
  *
  * Each row is one button that is either active or not, with no group headings or
  * secondary captions: the sidebar's only job is navigation. Crimson marks the

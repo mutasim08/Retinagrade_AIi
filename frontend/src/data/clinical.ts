@@ -155,15 +155,12 @@ export interface NavItem {
 /**
  * Primary navigation.
  *
- * Exactly the three screens that exist and work, in workflow order: screen an
- * image, inspect why the model graded it, then confirm which model and
- * checkpoint produced the grade. Nothing else is listed, so nothing can be
- * opened that has no content behind it.
+ * The two available screens, in workflow order: screen an image, then inspect
+ * why the model graded it.
  */
 export const NAV_ITEMS: readonly NavItem[] = [
   { id: 'analyze', label: 'Analyze Image' },
   { id: 'explainability', label: 'Explainability' },
-  { id: 'model', label: 'Model' },
 ] as const
 
 /**

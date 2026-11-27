@@ -10,7 +10,6 @@ import { Skeleton } from './components/ui/Feedback'
 import { useImageSelection } from './hooks/useImageSelection'
 import { formatPercent, NO_VALUE } from './lib/format'
 import { AnalyzePage } from './pages/AnalyzePage'
-import { ModelPage } from './pages/ModelPage'
 import type {
   ModalityKey,
   NavItemId,
@@ -32,10 +31,6 @@ const PAGE_META: Record<NavItemId, { title: string; subtitle: string }> = {
   explainability: {
     title: 'Explainability',
     subtitle: 'Grad-CAM activation map for the predicted grade',
-  },
-  model: {
-    title: 'Model',
-    subtitle: 'Architecture, checkpoints and inference configuration',
   },
 }
 
@@ -251,7 +246,7 @@ function GradCamCard({
  * Single-page UI shell.
  *
  * The modality, selected image and run status live here rather than inside
- * `AnalyzePage` so that switching to Explainability or Model keeps the same
+ * `AnalyzePage` so that switching to Explainability keeps the same
  * capture on screen instead of resetting the workspace.
  *
  * "Analyze Image" is the only place that talks to the API. One click runs
@@ -405,10 +400,6 @@ export default function App() {
             onGoToAnalyze={() => setActiveItem('analyze')}
           />
         </div>
-      ) : null}
-
-      {activeItem === 'model' ? (
-        <ModelPage prediction={response?.prediction ?? null} gradCam={gradCam} />
       ) : null}
     </AppShell>
   )

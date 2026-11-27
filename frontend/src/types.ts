@@ -113,4 +113,4 @@ export interface AnalysisRecord {
   probabilities: Record<string, number> | null
 }
 
-export type NavItemId = 'analyze' | 'explainability' | 'model'
+export type NavItemId = 'analyze' | 'explainability'
